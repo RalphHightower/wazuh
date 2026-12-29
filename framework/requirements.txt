@@ -42,7 +42,7 @@ python-multipart==0.0.31
 PyYAML==6.0.3
 referencing==0.31.1
 regex==2026.5.9
-requests==2.33.1
+requests==2.34.2
 rpds-py==0.15.2
 secure==0.3.0
 setuptools==84.1.0
